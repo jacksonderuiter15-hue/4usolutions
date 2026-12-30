@@ -164,13 +164,6 @@
         <a class="btn-secondary-link" href="https://omggutters.com/questionnaire" target="_top">📋 Get a Free Estimate for Another Project</a>
         <a class="btn-secondary-link" href="https://omggutters.com" target="_top" style="background:transparent;border:1.5px solid rgba(255,255,255,.15);">← Back to Homepage</a>
       </div>
-
-      <div class="promo-card">
-        <span class="gift-emoji">🎁</span>
-        <h3>A Thank-You Gift</h3>
-        <p>Get <strong>$25 off</strong> your next cleaning. Reserve your spot now for as little as <strong>$50 down</strong> — schedule any time in the next 12 months.</p>
-        <button class="claim-btn" onclick="showScreen('claim')">Claim This Offer →</button>
-      </div>
     </div>
 
     <!-- SCREEN 4: Unhappy path - private feedback form -->
@@ -216,52 +209,6 @@
       <div class="public-review-note" style="border-top:none;padding-top:0;">
         You're also welcome to <a href="https://g.page/r/CSZELZDZqX9_EAE/review" target="_blank">share your experience on Google</a> any time.
       </div>
-
-      <div class="promo-card">
-        <span class="gift-emoji">🎁</span>
-        <h3>A Small Thank-You</h3>
-        <p>We'd still like to make this right with <strong>$25 off</strong> your next cleaning. Reserve your spot for as little as <strong>$50 down</strong> — schedule any time in the next 12 months.</p>
-        <button class="claim-btn" onclick="showScreen('claim')">Claim This Offer →</button>
-      </div>
-    </div>
-
-    <!-- SCREEN 6: Claim the $25 off / deposit offer -->
-    <div class="screen" id="screen-claim">
-      <span class="gift-emoji" style="font-size:34px;">🎁</span>
-      <h1 style="font-size:21px;">Reserve Your $25-Off Cleaning</h1>
-      <p class="lede">Lock in your spot with a $50 deposit — schedule any time in the next 12 months. Fill this out and we'll call you to confirm the date and take the deposit.</p>
-
-      <form id="claimForm" action="https://formspree.io/f/xpqvljez" method="POST">
-        <input type="hidden" name="_subject" value="🎁 $25 off claim — $50 deposit request — OMG Gutters">
-        <div class="field">
-          <label for="cl-name">Full name</label>
-          <input type="text" id="cl-name" name="name" placeholder="Jane Smith" required>
-        </div>
-        <div class="field">
-          <label for="cl-phone">Phone number</label>
-          <input type="tel" id="cl-phone" name="phone" placeholder="(810) 322-0939" required>
-        </div>
-        <div class="field">
-          <label for="cl-address">Property address</label>
-          <input type="text" id="cl-address" name="address" placeholder="Street, City, MI" required>
-        </div>
-        <div class="field">
-          <label for="cl-window">Preferred scheduling window</label>
-          <input type="text" id="cl-window" name="preferred_window" placeholder="e.g. Spring 2027, or a specific date" required>
-        </div>
-        <button type="submit" class="submit">Request My Spot</button>
-      </form>
-
-      <div class="backlink" onclick="showScreen('ask')">← Back</div>
-    </div>
-
-    <!-- SCREEN 7: Claim thank-you -->
-    <div class="screen" id="screen-claim-thanks">
-      <div class="check">
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 12.5L9 17.5L20 6.5" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </div>
-      <h1>Request received!</h1>
-      <p class="lede">We'll call you shortly to confirm your date and take the $50 deposit. Your $25 off is locked in.</p>
     </div>
 
   </div>
@@ -293,33 +240,6 @@ document.getElementById('feedbackForm').addEventListener('submit', function(e){
   .then(response => {
     if(response.ok){
       showScreen('unhappy-thanks');
-    } else {
-      throw new Error('failed');
-    }
-  })
-  .catch(() => {
-    btn.disabled = false;
-    btn.textContent = originalText;
-    alert("Something went wrong sending this. Please call us directly at (810) 322-0939.");
-  });
-});
-
-document.getElementById('claimForm').addEventListener('submit', function(e){
-  e.preventDefault();
-  const form = e.target;
-  const btn = form.querySelector('button.submit');
-  const originalText = btn.textContent;
-  btn.disabled = true;
-  btn.textContent = 'Sending...';
-
-  fetch(form.action, {
-    method: 'POST',
-    body: new FormData(form),
-    headers: { 'Accept': 'application/json' }
-  })
-  .then(response => {
-    if(response.ok){
-      showScreen('claim-thanks');
     } else {
       throw new Error('failed');
     }
