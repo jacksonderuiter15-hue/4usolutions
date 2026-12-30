@@ -7,6 +7,8 @@
 <meta name="description" content="OMG Gutters (Oakland Macomb Genesee) — Southeast Michigan's trusted gutter installation, cleaning, and exterior service experts. Veteran owned, locally operated. Free estimates. Call (810) 322-0939.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="canonical" href="https://omggutters.com/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "@id": "https://omggutters.com/#business", "name": "OMG Gutters", "url": "https://omggutters.com/", "telephone": "+1-810-322-0939", "email": "hello@omggutters.com", "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "18:00"}, "areaServed": [{"@type": "AdministrativeArea", "name": "Oakland County, Michigan"}, {"@type": "AdministrativeArea", "name": "Macomb County, Michigan"}, {"@type": "AdministrativeArea", "name": "Genesee County, Michigan"}]}</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0;}
 :root{
@@ -133,7 +135,7 @@ section{padding:80px 24px;}
 .areas-bg{background:var(--navy);}
 .areas-title{color:white;}
 .areas-sub{color:rgba(255,255,255,0.7);}
-.counties-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:40px;}
+.counties-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px;}
 .county-card{background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);border-radius:12px;padding:16px;text-align:center;transition:all 0.15s;}
 .county-card:hover{background:rgba(255,255,255,0.15);}
 .county-name{font-size:15px;font-weight:700;color:white;margin-bottom:4px;}
@@ -193,7 +195,7 @@ footer{background:var(--navy);color:white;padding:48px 24px 24px;}
   .services-grid{grid-template-columns:1fr;}
   .why-grid{grid-template-columns:1fr;}
   .gallery-grid{grid-template-columns:repeat(2,1fr);}
-  .counties-grid{grid-template-columns:repeat(2,1fr);}
+  .counties-grid{grid-template-columns:1fr;}
   .nav-links{display:none;}
   .form-row{grid-template-columns:1fr;}
   .hero h1{font-size:30px;}
@@ -330,25 +332,25 @@ footer{background:var(--navy);color:white;padding:48px 24px 24px;}
         <div class="service-icon">🏠</div>
         <div class="service-name">Seamless Gutter Installation</div>
         <div class="service-desc">Custom-fit seamless aluminum gutters in a variety of colors and sizes. Built on-site for a perfect fit — no leaky seams.</div>
-        <div class="service-link">Learn More →</div>
+        <a class="service-link" href="/gutter-installation/" onclick="event.stopPropagation()">Seamless gutter installation: details →</a>
       </div>
       <div class="service-card" onclick="openService('guards')">
         <div class="service-icon">🛡️</div>
         <div class="service-name">Gutter Guard Installation</div>
         <div class="service-desc">Keep leaves and debris out for good. Our professional-grade guards reduce maintenance and extend gutter life significantly.</div>
-        <div class="service-link">Learn More →</div>
+        <a class="service-link" href="/gutter-guards/" onclick="event.stopPropagation()">Gutter guards: details →</a>
       </div>
       <div class="service-card" onclick="openService('cleaning')">
         <div class="service-icon">🧹</div>
         <div class="service-name">Gutter Cleaning & Cleanouts</div>
         <div class="service-desc">Thorough cleaning of all debris, leaves, and buildup. We flush downspouts and ensure everything flows properly.</div>
-        <div class="service-link">Learn More →</div>
+        <a class="service-link" href="/gutter-cleaning/" onclick="event.stopPropagation()">Gutter cleaning: details →</a>
       </div>
       <div class="service-card" onclick="openService('repair')">
         <div class="service-icon">🔧</div>
         <div class="service-name">Gutter Repair</div>
         <div class="service-desc">Sagging gutters, leaks, loose hangers, or fascia damage — we diagnose and fix it right the first time.</div>
-        <div class="service-link">Learn More →</div>
+        <a class="service-link" href="/gutter-repair/" onclick="event.stopPropagation()">Gutter repair: details →</a>
       </div>
       <div class="service-card" onclick="openService('washing')">
         <div class="service-icon">🏡</div>
@@ -394,7 +396,7 @@ footer{background:var(--navy);color:white;padding:48px 24px 24px;}
         <div class="section-label">About OMG Gutters</div>
         <h2 class="section-title">Southeast Michigan's Neighborhood Gutter Experts</h2>
         <p style="font-size:16px;color:var(--muted);line-height:1.8;margin-bottom:20px;">OMG Gutters — short for Oakland Macomb Genesee — has been protecting Southeast Michigan homes for over 5 years. With more than 12 years of hands-on industry experience, our team knows exactly how to diagnose and solve any gutter or exterior problem — right the first time.</p>
-        <p style="font-size:16px;color:var(--muted);line-height:1.8;margin-bottom:28px;">As a veteran-owned, locally operated company, we treat every home like our own. We serve homeowners, builders, general contractors, and real estate professionals across Oakland, Genesee, Lapeer, Macomb, and Wayne counties.</p>
+        <p style="font-size:16px;color:var(--muted);line-height:1.8;margin-bottom:28px;">As a veteran-owned, locally operated company, we treat every home like our own. We serve homeowners, builders, general contractors, and real estate professionals across Oakland, Macomb, and Genesee Counties.</p>
         <a href="#estimate" class="btn-primary" style="display:inline-flex;">Get a Free Estimate →</a>
       </div>
       <div class="why-grid">
@@ -433,24 +435,7 @@ footer{background:var(--navy);color:white;padding:48px 24px 24px;}
     <div class="section-label">Our Work</div>
     <h2 class="section-title">Before & After Gallery</h2>
     <p class="section-sub">Real jobs, real results. See the quality of our work across Oakland, Macomb & Genesee homes.</p>
-    <div class="gallery-grid">
-      <div class="gallery-item" onclick="openPhoto('https://4usolutions.org/wp-content/uploads/2024/02/IMG_20230927_081411-3.jpg')"><img src="https://4usolutions.org/wp-content/uploads/2024/02/IMG_20230927_081411-3.jpg" alt="Gutter installation" loading="lazy" onerror="this.parentElement.innerHTML='<div class=gallery-placeholder>🏠</div>'"></div>
-      <div class="gallery-item" onclick="openPhoto('https://4usolutions.org/wp-content/uploads/2024/02/IMG_20230927_081411-4.jpg')"><img src="https://4usolutions.org/wp-content/uploads/2024/02/IMG_20230927_081411-4.jpg" alt="Gutter work" loading="lazy" onerror="this.parentElement.innerHTML='<div class=gallery-placeholder>🏠</div>'"></div>
-      <div class="gallery-item" onclick="openPhoto('https://4usolutions.org/wp-content/uploads/2024/02/PXL_20231102_194543834-scaled.jpg')"><img src="https://4usolutions.org/wp-content/uploads/2024/02/PXL_20231102_194543834-scaled.jpg" alt="Gutter cleaning" loading="lazy" onerror="this.parentElement.innerHTML='<div class=gallery-placeholder>🧹</div>'"></div>
-      <div class="gallery-item" onclick="openPhoto('https://4usolutions.org/wp-content/uploads/2024/02/PXL_20231103_194904924-scaled.jpg')"><img src="https://4usolutions.org/wp-content/uploads/2024/02/PXL_20231103_194904924-scaled.jpg" alt="Seamless gutters" loading="lazy" onerror="this.parentElement.innerHTML='<div class=gallery-placeholder>🛡️</div>'"></div>
-      <div class="gallery-item" onclick="openPhoto('https://4usolutions.org/wp-content/uploads/2024/02/PXL_20230723_235437095-scaled.jpg')"><img src="https://4usolutions.org/wp-content/uploads/2024/02/PXL_20230723_235437095-scaled.jpg" alt="Gutter guards" loading="lazy" onerror="this.parentElement.innerHTML='<div class=gallery-placeholder>🏡</div>'"></div>
-      <div class="gallery-item" onclick="openPhoto('https://4usolutions.org/wp-content/uploads/2024/02/PXL_20220623_143949371-scaled.jpg')"><img src="https://4usolutions.org/wp-content/uploads/2024/02/PXL_20220623_143949371-scaled.jpg" alt="Exterior cleaning" loading="lazy" onerror="this.parentElement.innerHTML='<div class=gallery-placeholder>🚿</div>'"></div>
-      <div class="gallery-item" onclick="openPhoto('https://4usolutions.org/wp-content/uploads/2024/02/PXL_20220623_134155286-scaled.jpg')"><img src="https://4usolutions.org/wp-content/uploads/2024/02/PXL_20220623_134155286-scaled.jpg" alt="Home washing" loading="lazy" onerror="this.parentElement.innerHTML='<div class=gallery-placeholder>🏠</div>'"></div>
-      <div class="gallery-item" onclick="openPhoto('https://4usolutions.org/wp-content/uploads/2024/02/PXL_20230111_213110969-scaled.jpg')"><img src="https://4usolutions.org/wp-content/uploads/2024/02/PXL_20230111_213110969-scaled.jpg" alt="Gutter installation" loading="lazy" onerror="this.parentElement.innerHTML='<div class=gallery-placeholder>🔧</div>'"></div>
-      <div class="gallery-item" onclick="openPhoto('https://4usolutions.org/wp-content/uploads/2024/02/PXL_20220430_201029419-scaled.jpg')"><img src="https://4usolutions.org/wp-content/uploads/2024/02/PXL_20220430_201029419-scaled.jpg" alt="Gutter work" loading="lazy" onerror="this.parentElement.innerHTML='<div class=gallery-placeholder>🏠</div>'"></div>
-      <div class="gallery-item" onclick="openPhoto('https://4usolutions.org/wp-content/uploads/2024/02/PXL_20220421_180141658-scaled.jpg')"><img src="https://4usolutions.org/wp-content/uploads/2024/02/PXL_20220421_180141658-scaled.jpg" alt="Exterior work" loading="lazy" onerror="this.parentElement.innerHTML='<div class=gallery-placeholder>🏡</div>'"></div>
-      <div class="gallery-item" onclick="openPhoto('https://4usolutions.org/wp-content/uploads/2024/02/IMG_0170.jpg')"><img src="https://4usolutions.org/wp-content/uploads/2024/02/IMG_0170.jpg" alt="Gutter installation" loading="lazy" onerror="this.parentElement.innerHTML='<div class=gallery-placeholder>🔧</div>'"></div>
-      <div class="gallery-item" onclick="openPhoto('https://4usolutions.org/wp-content/uploads/2024/02/IMG_0069-1.jpg')"><img src="https://4usolutions.org/wp-content/uploads/2024/02/IMG_0069-1.jpg" alt="Gutter guards" loading="lazy" onerror="this.parentElement.innerHTML='<div class=gallery-placeholder>🛡️</div>'"></div>
-      <div class="gallery-item" onclick="openPhoto('https://4usolutions.org/wp-content/uploads/2024/02/IMG_0066-1.jpg')"><img src="https://4usolutions.org/wp-content/uploads/2024/02/IMG_0066-1.jpg" alt="Seamless gutters" loading="lazy" onerror="this.parentElement.innerHTML='<div class=gallery-placeholder>🏠</div>'"></div>
-      <div class="gallery-item" onclick="openPhoto('https://4usolutions.org/wp-content/uploads/2024/02/IMG_0071.jpg')"><img src="https://4usolutions.org/wp-content/uploads/2024/02/IMG_0071.jpg" alt="Gutter cleanout" loading="lazy" onerror="this.parentElement.innerHTML='<div class=gallery-placeholder>🧹</div>'"></div>
-      <div class="gallery-item" onclick="openPhoto('https://4usolutions.org/wp-content/uploads/2024/02/IMG_0183-1.jpg')"><img src="https://4usolutions.org/wp-content/uploads/2024/02/IMG_0183-1.jpg" alt="Finished gutters" loading="lazy" onerror="this.parentElement.innerHTML='<div class=gallery-placeholder>✅</div>'"></div>
-      <div class="gallery-item" onclick="openPhoto('https://4usolutions.org/wp-content/uploads/2024/02/gutters-half-round-4-1536x1157.jpg')"><img src="https://4usolutions.org/wp-content/uploads/2024/02/gutters-half-round-4-1536x1157.jpg" alt="Half round gutters" loading="lazy" onerror="this.parentElement.innerHTML='<div class=gallery-placeholder>🏠</div>'"></div>
-    </div>
+    <div class="gallery-grid"><figure style="margin:0"><div class="gallery-item" onclick="openPhoto('https://4usolutions.org/wp-content/uploads/2024/02/PXL_20220623_134155286-scaled.jpg')"><img src="https://4usolutions.org/wp-content/uploads/2024/02/PXL_20220623_134155286-scaled.jpg" alt="Before: packed with leaves" loading="lazy"></div><figcaption style="font-weight:700;font-size:15px;color:var(--navy);padding-top:6px">Before: packed with leaves</figcaption></figure><figure style="margin:0"><div class="gallery-item" onclick="openPhoto('https://4usolutions.org/wp-content/uploads/2024/02/PXL_20220623_143949371-scaled.jpg')"><img src="https://4usolutions.org/wp-content/uploads/2024/02/PXL_20220623_143949371-scaled.jpg" alt="After: same corner, cleaned" loading="lazy"></div><figcaption style="font-weight:700;font-size:15px;color:var(--navy);padding-top:6px">After: same corner, cleaned</figcaption></figure><figure style="margin:0"><div class="gallery-item" onclick="openPhoto('https://4usolutions.org/wp-content/uploads/2024/02/IMG_20230927_081411-3.jpg')"><img src="https://4usolutions.org/wp-content/uploads/2024/02/IMG_20230927_081411-3.jpg" alt="Before: open gutter" loading="lazy"></div><figcaption style="font-weight:700;font-size:15px;color:var(--navy);padding-top:6px">Before: open gutter</figcaption></figure><figure style="margin:0"><div class="gallery-item" onclick="openPhoto('https://4usolutions.org/wp-content/uploads/2024/02/IMG_20230927_081411-4.jpg')"><img src="https://4usolutions.org/wp-content/uploads/2024/02/IMG_20230927_081411-4.jpg" alt="After: same run, covered" loading="lazy"></div><figcaption style="font-weight:700;font-size:15px;color:var(--navy);padding-top:6px">After: same run, covered</figcaption></figure><figure style="margin:0"><div class="gallery-item" onclick="openPhoto('https://4usolutions.org/wp-content/uploads/2024/02/PXL_20230723_235437095-scaled.jpg')"><img src="https://4usolutions.org/wp-content/uploads/2024/02/PXL_20230723_235437095-scaled.jpg" alt="Gutter guard up close" loading="lazy"></div><figcaption style="font-weight:700;font-size:15px;color:var(--navy);padding-top:6px">Gutter guard up close</figcaption></figure><figure style="margin:0"><div class="gallery-item" onclick="openPhoto('https://4usolutions.org/wp-content/uploads/2024/02/gutters-half-round-4-1536x1157.jpg')"><img src="https://4usolutions.org/wp-content/uploads/2024/02/gutters-half-round-4-1536x1157.jpg" alt="Half round gutters on brick" loading="lazy"></div><figcaption style="font-weight:700;font-size:15px;color:var(--navy);padding-top:6px">Half round gutters on brick</figcaption></figure><figure style="margin:0"><div class="gallery-item" onclick="openPhoto('https://4usolutions.org/wp-content/uploads/2024/02/PXL_20231103_194904924-scaled.jpg')"><img src="https://4usolutions.org/wp-content/uploads/2024/02/PXL_20231103_194904924-scaled.jpg" alt="Clear gutter in leaf season" loading="lazy"></div><figcaption style="font-weight:700;font-size:15px;color:var(--navy);padding-top:6px">Clear gutter in leaf season</figcaption></figure><figure style="margin:0"><div class="gallery-item" onclick="openPhoto('https://4usolutions.org/wp-content/uploads/2024/02/PXL_20220421_180141658-scaled.jpg')"><img src="https://4usolutions.org/wp-content/uploads/2024/02/PXL_20220421_180141658-scaled.jpg" alt="Gutter along a steep roof" loading="lazy"></div><figcaption style="font-weight:700;font-size:15px;color:var(--navy);padding-top:6px">Gutter along a steep roof</figcaption></figure></div>
 
     <!-- LIGHTBOX -->
     <div id="lightbox" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.92);z-index:1000;align-items:center;justify-content:center;cursor:pointer;" onclick="closeLightbox()">
@@ -494,31 +479,26 @@ footer{background:var(--navy);color:white;padding:48px 24px 24px;}
   <div class="section-inner">
     <div class="section-label" style="color:rgba(255,255,255,0.5);">Coverage Area</div>
     <h2 class="section-title areas-title">Areas We Serve</h2>
-    <p class="section-sub areas-sub">Proudly serving homeowners and contractors across 5 Southeast Michigan counties.</p>
+    <p class="section-sub areas-sub">Proudly serving homeowners and contractors across Oakland, Macomb and Genesee Counties. That is what OMG stands for.</p>
     <div class="counties-grid">
       <div class="county-card">
         <div class="county-name">Oakland County</div>
-        <div class="county-cities">Clarkston · Waterford · Rochester · Novi · Bloomfield · Lake Orion · Commerce</div>
+        <div class="county-cities"><a href="/clarkston/" style="text-decoration:underline">Clarkston</a> · Waterford · Rochester · Novi · Bloomfield · <a href="/lake-orion/" style="text-decoration:underline">Lake Orion</a> · Commerce</div>
       </div>
       <div class="county-card">
         <div class="county-name">Genesee County</div>
         <div class="county-cities">Flint · Fenton · Flushing · Davison · Burton · Grand Blanc · Linden</div>
       </div>
       <div class="county-card">
-        <div class="county-name">Lapeer County</div>
-        <div class="county-cities">Lapeer · Almont · Attica · Dryden · Imlay City · North Branch</div>
-      </div>
-      <div class="county-card">
         <div class="county-name">Macomb County</div>
         <div class="county-cities">Shelby · Chesterfield · Clinton · Warren · Sterling · Utica · Macomb</div>
-      </div>
-      <div class="county-card">
-        <div class="county-name">Wayne County</div>
-        <div class="county-cities">Canton · Livonia · Northville · Westland · Dearborn · Plymouth</div>
       </div>
     </div>
   </div>
 </section>
+
+<!-- PROMOTIONS -->
+<section id="promotions" style="background:#ffe2cf;padding:56px 24px;"><div class="section-inner"><h2 class="section-title">Promotions and discounts</h2><p style="margin-bottom:10px;"><b>Yard sign discount: $45 off.</b> Let us keep a small OMG Gutters sign in your yard for two weeks after the job.</p><p style="margin-bottom:10px;"><b>Senior discount: $10 off</b> for retired seniors. Combines with the yard sign discount.</p><p style="margin-bottom:10px;"><b>Military discount: $10 off.</b> We are veteran owned ourselves. Combines with the yard sign discount.</p><p style="margin-bottom:10px;"><b>Repeat customers keep last year's price.</b> <a href="/gutter-cleaning/#plan" style="text-decoration:underline">See the two-year cleaning plan</a>.</p><p style="margin-bottom:22px;">Other offers change through the year. Ask what is running when you request your estimate.</p><a href="#estimate" class="btn-primary">Ask about discounts</a></div></section>
 
 <!-- CTA BANNER -->
 <div class="cta-section">
@@ -768,7 +748,7 @@ const services={
       'Recommended twice per year — spring and fall',
       'Same-day service often available'
     ],
-    why:'Clogged gutters are the #1 cause of basement flooding, foundation damage, and fascia rot. A $150 cleaning can save you thousands in repairs. We recommend cleanouts every spring and fall — especially across Oakland, Macomb & Genesee where maples and oaks drop heavily.',
+    why:'Clogged gutters are the #1 cause of basement flooding, foundation damage, and fascia rot. A cleaning can save you thousands in repairs. We recommend cleanouts every spring and fall — especially across Oakland, Macomb & Genesee where maples and oaks drop heavily.',
     img:'https://4usolutions.org/wp-content/uploads/2024/02/PXL_20231102_194543834-scaled.jpg'
   },
   repair:{
